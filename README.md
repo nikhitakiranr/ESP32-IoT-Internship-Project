@@ -46,7 +46,7 @@ The complete project is implemented and tested using the Wokwi simulator.
 - LEDs and Pushbuttons
 
 ## Project Links
-- Wokwi Simulation: [Add your Wokwi project link here]
+- Wokwi Simulation: https://wokwi.com/projects/482856261803542529
 
 ## Repository Contents
 - `sketch.ino` – Integrated ESP32 source code.
